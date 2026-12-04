@@ -422,6 +422,6 @@ section.foto-section {
 
 
 /* Centered footer attribution */
-.footer-powered { text-align: center; padding: 12px 0 0; color: #fff; font-size: 14px; }
+.footer-powered { display: inline; padding-left: 12px; color: #fff; font-size: 14px; white-space: nowrap; }
 .footer-powered a { color: #38BDF8; font-weight: 700; text-decoration: none; }
 .footer-powered a:hover, .footer-powered a:focus { text-decoration: underline; }
