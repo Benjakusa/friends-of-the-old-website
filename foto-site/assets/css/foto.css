@@ -419,3 +419,9 @@ section.foto-section {
 @media (max-width: 767px) {
   .site-brand-name { display: none !important; }
 }
+
+
+/* Centered footer attribution */
+.footer-powered { text-align: center; padding: 12px 0 0; color: #fff; font-size: 14px; }
+.footer-powered a { color: #38BDF8; font-weight: 700; text-decoration: none; }
+.footer-powered a:hover, .footer-powered a:focus { text-decoration: underline; }
