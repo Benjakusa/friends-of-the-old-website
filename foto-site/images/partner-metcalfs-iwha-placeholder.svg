@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 560" role="img" aria-label="Photo needed: Prof. Robert and Dr. MaryBeth Metcalf with IWHA">
+  <rect width="900" height="560" fill="#f2f9fc"/>
+  <rect x="22" y="22" width="856" height="516" rx="20" fill="none" stroke="#38bdf8" stroke-width="3" stroke-dasharray="12 10"/>
+  <circle cx="450" cy="205" r="76" fill="#e6f7ff" stroke="#111827" stroke-width="3"/>
+  <path d="M402 201c10-35 86-35 96 0m-107 62c8-34 109-34 117 0" fill="none" stroke="#111827" stroke-width="5" stroke-linecap="round"/>
+  <text x="450" y="355" text-anchor="middle" font-family="Arial,sans-serif" font-size="25" font-weight="700" fill="#111827">PHOTO NEEDED</text>
+  <text x="450" y="395" text-anchor="middle" font-family="Arial,sans-serif" font-size="21" fill="#111827">Prof. Robert and Dr. MaryBeth Metcalf</text>
+  <text x="450" y="428" text-anchor="middle" font-family="Arial,sans-serif" font-size="21" fill="#111827">with International Water and Health Alliances</text>
+</svg>
